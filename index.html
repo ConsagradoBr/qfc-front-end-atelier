@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QFC Front-End Atelier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="builder">
+    <aside class="controls">
+      <p class="eyebrow">Projeto Website / frontend</p>
+      <h1>Front-End Atelier</h1>
+      <label>Nome do produto<input id="brand" value="Oficina Atlas"></label>
+      <label>Oferta<input id="headline" value="Sites claros para negócios locais"></label>
+      <label>Descrição<textarea id="copy" rows="5">Landing pages rápidas, responsivas e com conteúdo direto para transformar visitas em conversas comerciais.</textarea></label>
+      <label>Cor principal<input id="accent" type="color" value="#2f7dff"></label>
+      <label>Setor
+        <select id="industry">
+          <option>Serviços industriais</option>
+          <option>Clínica local</option>
+          <option>Consultoria</option>
+          <option>Educação</option>
+        </select>
+      </label>
+      <div class="actions">
+        <button id="exportBtn">Exportar HTML</button>
+        <button id="resetBtn">Resetar</button>
+      </div>
+    </aside>
+
+    <section class="preview" id="preview">
+      <nav>
+        <strong data-bind="brand">Oficina Atlas</strong>
+        <a href="#contato">Contato</a>
+      </nav>
+      <section class="hero">
+        <div>
+          <span id="industryBadge">Serviços industriais</span>
+          <h2 data-bind="headline">Sites claros para negócios locais</h2>
+          <p data-bind="copy">Landing pages rápidas, responsivas e com conteúdo direto para transformar visitas em conversas comerciais.</p>
+          <a class="cta" href="#contato">Solicitar proposta</a>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div></div><div></div><div></div>
+        </div>
+      </section>
+      <section class="proof">
+        <article><strong>1.8s</strong><span>Meta de carregamento</span></article>
+        <article><strong>100%</strong><span>Layout responsivo</span></article>
+        <article><strong>SEO</strong><span>Estrutura semântica</span></article>
+      </section>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
